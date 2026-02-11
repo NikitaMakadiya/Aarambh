@@ -1,1 +1,6 @@
 @import "tailwindcss";
+@theme {
+  --brand-lightbrown: #8f4c20;
+  --color-darkbrown: #6c1e1f;
+  --color-lightbrown: #8f4c20;
+}
